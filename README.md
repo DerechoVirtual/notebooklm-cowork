@@ -25,7 +25,7 @@ Coloca la carpeta `notebooklm-cowork/` en tu directorio de skills:
 O clónala directamente:
 
 ```bash
-git clone https://github.com/TU-USUARIO/notebooklm-cowork.git ~/.claude/skills/notebooklm-cowork
+git clone https://github.com/DerechoVirtual/notebooklm-cowork.git ~/.claude/skills/notebooklm-cowork
 ```
 
 Reinicia Claude para que detecte la skill.
