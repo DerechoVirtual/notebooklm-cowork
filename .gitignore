@@ -1,0 +1,11 @@
+# Nunca subir sesiones ni credenciales
+storage_state.json
+*storage_state*.json
+.notebooklm/
+cookies.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
